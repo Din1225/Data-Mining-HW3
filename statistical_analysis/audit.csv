@@ -1,0 +1,3 @@
+split,users,catalogue,unique_targets,methods,checked_slates,min_candidates,max_candidates,ledger_and_raw_match,slates_eligible_and_rank_consistent,fusion_equals_als_blend
+test,1480,230956,1345,24,35520,226939,230951,True,True,True
+prospective,532,231448,517,23,12236,227377,231443,True,True,True

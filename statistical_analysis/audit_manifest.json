@@ -1,0 +1,34 @@
+{
+  "source_commit": "8878aa439cab6b8c9db413aa7ad5320bf980fcbe",
+  "script_sha256": "05ad76a2790ad4f10e8699f554cbd6cc0a472aa5d30eb6be839c7d77a857e8cc",
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "seed": 20261129,
+  "bootstrap": 10000,
+  "permutations": 50000,
+  "excluded_prepublication_reviews": 1246,
+  "raw_checksums": "6a8136d1da9e03396a9f52d72200b3fddb8fe103f11e1496effca30ac4e0539f  RAW_recipes.csv\n4e278d2f687b1020f5694e51003a7d6174344b51aebbdf4530de88b5c6a78ee4  RAW_interactions.csv\n",
+  "overlap": {
+    "test_users": 1480,
+    "later_users": 532,
+    "same_user_target": 142,
+    "later_other_pairs": 390,
+    "shared_users": 461,
+    "note": "Different pair does not imply independent user or disjoint observation window."
+  },
+  "inputs": {
+    "main_experiments/predictions/prospective_ranks.csv": "6936ee29b71fd18abbb2373b871a745a9a98860b38d7b8ada1fa3ff5d3fde3f3",
+    "main_experiments/predictions/test_top10.csv": "180a21b4669a48706da751a7fb75d0743eaa32f08040563d1f823842f8ec9c70",
+    "main_experiments/predictions/prospective_top10.csv": "a7dfd95de982c13865a745dd7752ca9dee61b5a7e98f34d03df2fee54c276f61",
+    "main_experiments/predictions/test_ranks.csv": "34627c9385340c1cc4c08d0f0764d60683d7da8eb312acd10e6638d4fafd4838",
+    "main_experiments/main_table.csv": "4de2db9755a385c203cf0f6d80fcedb8690bcb659170e9175451e453f274d1e8",
+    "main_experiments/methods.csv": "1a872026560bd930c586c68e223b476dabaafb97c686055d8b820c3fa1396ec3",
+    "main_experiments/ablation_table.csv": "4c3e6c3c59598e90a99c63d5ccbcd3ec04dc2e15e7edc207eb94640397baccb6"
+  },
+  "limitations": [
+    "Frozen CPU predictions; not independently retrained or rescored.",
+    "Audit verifies exported slates and rank consistency, not every full-catalogue score.",
+    "Post-hoc analysis; user bootstrap conditional on fitted models; target cluster CI is sensitivity only.",
+    "Pointwise 95% CIs are not simultaneous; Holm covers both endpoints within each split and family.",
+    "2018 is overlapping retrospective replay, not an independent prospective holdout."
+  ]
+}

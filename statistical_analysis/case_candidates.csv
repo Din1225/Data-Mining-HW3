@@ -1,0 +1,60 @@
+user_id,target_id,target_name,type,baseline,primary_rank,baseline_rank,rank_ratio,familiar_author,target_prior_likes
+3288,150384,panera broccoli cheese soup,failure,adaptive_card,41,5,8.2,False,315
+28533,60350,easy stove top macaroni   cheese,failure,adaptive_card,55,10,5.5,False,225
+114468,69173,kittencal s italian melt in your mouth meatballs,success,two_year,7,11,0.6363636363636364,True,882
+114468,69173,kittencal s italian melt in your mouth meatballs,success,adaptive_card,7,17,0.4117647058823529,True,882
+115758,50719,the sweetest blueberry muffins,failure,als_blend,35,9,3.888888888888889,False,366
+124268,2886,best banana bread,failure,two_year,20,1,20.0,False,655
+136299,32204,whatever floats your boat  brownies,success,adaptive_card,7,32,0.21875,False,1060
+143497,54257,yes  virginia there is a great meatloaf,success,adaptive_card,8,31,0.25806451612903225,False,962
+146914,32204,whatever floats your boat  brownies,failure,two_year,19,10,1.9,False,1060
+146914,32204,whatever floats your boat  brownies,failure,als_blend,19,3,6.333333333333333,False,1060
+156352,135350,fannie farmer s classic baked macaroni   cheese,failure,two_year,20,9,2.2222222222222223,False,625
+156352,135350,fannie farmer s classic baked macaroni   cheese,failure,als_blend,20,2,10.0,False,625
+164913,39087,creamy cajun chicken pasta,success,adaptive_card,2,380,0.005263157894736842,False,1230
+169122,97496,soft snickerdoodle cookies,failure,adaptive_card,15,8,1.875,False,462
+176615,99476,the best easy beef and broccoli stir fry,success,als_blend,7,24,0.2916666666666667,True,511
+176706,89207,kittencal s chocolate frosting icing,failure,adaptive_card,30,9,3.3333333333333335,True,450
+183634,32614,fudge crinkles  a great 4 ingredient cake mix cookie,failure,als_blend,16,4,4.0,True,560
+216664,69173,kittencal s italian melt in your mouth meatballs,success,two_year,7,12,0.5833333333333334,False,882
+216664,69173,kittencal s italian melt in your mouth meatballs,success,adaptive_card,7,11,0.6363636363636364,False,882
+268272,89204,crock pot chicken with black beans   cream cheese,success,als_blend,2,20,0.1,False,1268
+268272,89204,crock pot chicken with black beans   cream cheese,success,adaptive_card,2,11,0.18181818181818182,False,1268
+310800,22782,jo mama s world famous spaghetti,success,adaptive_card,4,52,0.07692307692307693,False,994
+321879,132263,5 minute vegan pancakes,failure,adaptive_card,19,6,3.1666666666666665,False,202
+341344,67256,best ever banana cake with cream cheese frosting,success,adaptive_card,2,66,0.030303030303030304,False,1047
+348437,69173,kittencal s italian melt in your mouth meatballs,success,adaptive_card,8,29,0.27586206896551724,True,882
+398275,60350,easy stove top macaroni   cheese,success,two_year,8,15,0.5333333333333333,False,225
+398275,60350,easy stove top macaroni   cheese,success,als_blend,8,16,0.5,False,225
+536962,2886,best banana bread,failure,two_year,20,1,20.0,False,655
+536962,2886,best banana bread,failure,als_blend,20,6,3.3333333333333335,False,655
+572108,28148,oven fried chicken chimichangas,failure,als_blend,11,7,1.5714285714285714,False,752
+572108,28148,oven fried chicken chimichangas,failure,adaptive,11,10,1.1,False,752
+645114,99476,the best easy beef and broccoli stir fry,failure,als_blend,22,5,4.4,False,511
+665433,2886,best banana bread,failure,two_year,13,1,13.0,False,655
+665433,2886,best banana bread,failure,als_blend,13,2,6.5,False,655
+665433,2886,best banana bread,failure,adaptive_card,13,9,1.4444444444444444,False,655
+709474,129926,simply sour cream chicken enchiladas,failure,als_blend,14,4,3.5,False,547
+709474,129926,simply sour cream chicken enchiladas,failure,adaptive_card,14,8,1.75,False,547
+749244,129926,simply sour cream chicken enchiladas,success,two_year,7,12,0.5833333333333334,False,547
+763912,67256,best ever banana cake with cream cheese frosting,success,als_blend,2,12,0.16666666666666666,False,1047
+772033,26110,southern buttermilk biscuits,failure,two_year,15,10,1.5,False,508
+772033,26110,southern buttermilk biscuits,failure,adaptive_card,15,1,15.0,False,508
+894563,10744,delicious chicken pot pie,failure,als_blend,12,6,2.0,False,639
+920864,114392,ultimate pizza sauce,failure,adaptive_card,57,8,7.125,False,281
+928171,97496,soft snickerdoodle cookies,failure,adaptive_card,23,5,4.6,False,462
+1013938,4627,chicken tortilla soup ii,failure,als_blend,44,7,6.285714285714286,False,528
+1163252,108364,southern fried chicken,failure,adaptive_card,55,6,9.166666666666666,False,256
+1290880,261889,kittencal s buttery cut out sugar cookies w  icing that hardens,failure,adaptive_card,30,10,3.0,False,311
+1515403,129926,simply sour cream chicken enchiladas,failure,two_year,19,10,1.9,False,547
+1515403,129926,simply sour cream chicken enchiladas,failure,als_blend,19,7,2.7142857142857144,False,547
+1530179,32204,whatever floats your boat  brownies,success,adaptive_card,8,35,0.22857142857142856,False,1060
+1661468,2886,best banana bread,failure,two_year,31,1,31.0,False,655
+1666316,63689,my family s favorite sloppy joes  pizza joes,failure,als_blend,15,5,3.0,False,652
+1670583,135350,fannie farmer s classic baked macaroni   cheese,failure,two_year,13,9,1.4444444444444444,False,625
+1773580,39087,creamy cajun chicken pasta,success,als_blend,5,14,0.35714285714285715,False,1230
+1773580,39087,creamy cajun chicken pasta,success,adaptive_card,5,13,0.38461538461538464,False,1230
+2194917,66121,p  f  chang s mongolian beef by todd wilbur,success,two_year,9,29,0.3103448275862069,False,459
+2194917,66121,p  f  chang s mongolian beef by todd wilbur,success,als_blend,9,36,0.25,False,459
+1801126064,129926,simply sour cream chicken enchiladas,success,adaptive_card,10,11,0.9090909090909091,False,547
+1803118525,66121,p  f  chang s mongolian beef by todd wilbur,failure,adaptive_card,19,10,1.9,False,459

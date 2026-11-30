@@ -1,0 +1,5 @@
+split,target_author_seen,n,before_hits,after_hits,gains,losses,improved_ranks,worsened_ranks,tied_ranks
+test,True,178,3,3,0,0,174,3,1
+test,False,1302,24,23,0,1,0,1193,109
+prospective,True,83,1,1,0,0,81,2,0
+prospective,False,449,6,5,0,1,0,414,35
